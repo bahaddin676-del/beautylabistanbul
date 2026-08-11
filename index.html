@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<!--
+  BEAUTY LAB — Luxury Salon Website
+  Static, self-contained. Open index.html directly or host anywhere.
+  Photo placeholders are click-to-upload and saved in your browser.
+-->
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Beauty Lab İstanbul — premium tırnak, kirpik, kaş, buz lazer ve ağda uygulamaları. Your Beauty. Our Art." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#A66670" />
+  <meta name="author" content="Beauty Lab İstanbul" />
+  <link rel="canonical" href="https://beautylabistanbul.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Beauty Lab İstanbul" />
+  <meta property="og:title" content="Beauty Lab İstanbul — Your Beauty. Our Art." />
+  <meta property="og:description" content="Premium nails, lashes, brows, ice laser & waxing in Beşiktaş, Istanbul. Book your appointment on WhatsApp." />
+  <meta property="og:url" content="https://beautylabistanbul.com/" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Beauty Lab İstanbul — Güzelliğiniz, Bizim Sanatımız</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23A66670'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23F6DEE1' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23C6A15B'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Scroll progress -->
+  <div class="progress" id="progress"></div>
+
+  <!-- ============================ NAV ============================ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="brand" aria-label="Beauty Lab">
+        <span class="brand__name">BEAUTY LAB</span>
+        <span class="brand__tag">Istanbul</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#home"      data-i18n="nav_home">Ana Sayfa</a>
+        <a href="#about"     data-i18n="nav_about">Hakkımızda</a>
+        <a href="#services"  data-i18n="nav_services">Hizmetler</a>
+        <a href="#gallery"   data-i18n="nav_gallery">Galeri</a>
+        <a href="#instagram" data-i18n="nav_instagram">Instagram</a>
+        <a href="#contact"   data-i18n="nav_contact">İletişim</a>
+      </nav>
+
+      <div class="nav__actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button data-lang="tr" aria-label="Türkçe">TR</button>
+          <button data-lang="en" aria-label="English">EN</button>
+          <button data-lang="ar" aria-label="العربية">AR</button>
+        </div>
+        <button class="btn btn-primary nav-book" data-open-book data-i18n="nav_book">Randevu Al</button>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+
+  <!-- ============================ HERO ============================ -->
+  <section class="hero" id="home">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="sparkle-layer" id="heroSparkles"></div>
+
+    <div class="container">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <div class="hero__eyebrow" data-reveal>
+            <span>NAILS</span><span>LASHES</span><span>BROWS</span><span>LASER</span><span>WAX</span>
+          </div>
+          <h1 class="hero__title d1" data-reveal>BEAUTY&nbsp;LAB</h1>
+          <p class="hero__sub" data-reveal data-i18n="hero_sub">Güzelliğiniz, bizim sanatımız.</p>
+          <p class="hero__sub2" data-reveal data-i18n="hero_sub2">İstanbul’un kalbinde lüks bir güzellik deneyimi.</p>
+          <div class="hero__cta" data-reveal>
+            <button class="btn btn-primary btn-lg" data-open-book data-i18n="hero_book">Randevu Al</button>
+            <a class="btn btn-ghost btn-lg" href="#services" data-i18n="hero_explore">Hizmetlerimizi Keşfet</a>
+          </div>
+          <div class="hero__stats" data-reveal>
+            <div class="hero__stat"><b>01</b><span data-i18n="hero_stat1">Uzman Dokunuş</span></div>
+            <div class="hero__stat"><b>02</b><span data-i18n="hero_stat2">Premium Bakım</span></div>
+            <div class="hero__stat"><b>03</b><span data-i18n="hero_stat3">Lüks Deneyim</span></div>
+          </div>
+        </div>
+
+        <div class="hero__media d2" data-reveal>
+          <span class="hero__ring"></span>
+          <div class="hero__frame">
+            <div class="ph" data-ph="hero-main" data-cat="salon" role="button" tabindex="0">
+              <button class="ph__remove" data-remove aria-label="remove">&times;</button>
+              <div class="ph__body">
+                <span class="ph__icon"></span>
+                <span class="ph__title" data-i18n="ph_title">FOTOĞRAFINIZ BURAYA</span>
+                <span class="ph__hint"><b data-i18n="ph_add">Fotoğraf Ekle</b></span>
+              </div>
+            </div>
+          </div>
+          <div class="hero__badge"><span class="dot"></span><span data-i18n="hero_badge">Randevu ile çalışıyoruz</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ ABOUT ============================ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__media" data-reveal>
+          <div class="about__frame">
+            <div class="ph" data-ph="about-main" data-cat="salon" role="button" tabindex="0">
+              <button class="ph__remove" data-remove aria-label="remove">&times;</button>
+              <div class="ph__body">
+                <span class="ph__icon"></span>
+                <span class="ph__title" data-i18n="ph_title">FOTOĞRAFINIZ BURAYA</span>
+                <span class="ph__hint"><b data-i18n="ph_add">Fotoğraf Ekle</b></span>
+              </div>
+            </div>
+          </div>
+          <div class="about__accent">
+            <div class="num" data-i18n="about_accent_num">01</div>
+            <p data-i18n="about_accent">Ayrıntıya gösterilen özen</p>
+          </div>
+        </div>
+
+        <div class="about__copy d1" data-reveal>
+          <span class="eyebrow" data-i18n="about_eyebrow">Hakkımızda</span>
+          <h2 class="section-title">
+            <span data-i18n="about_title_a">Güzelliğin</span>
+            <em data-i18n="about_title_em">Zarafetle</em>
+            <span data-i18n="about_title_b">Buluştuğu Yer.</span>
+          </h2>
+          <p data-i18n="about_p1">Beauty Lab, profesyonel güzellik uygulamalarını bir araya getirir.</p>
+          <p data-i18n="about_p2">Her şey sakin ve zarif bir atmosferde ustalıkla tamamlanır.</p>
+          <p class="signature" data-i18n="about_sign">Beauty Lab İstanbul</p>
+        </div>
+      </div>
+
+      <!-- WHY -->
+      <div class="why center section-head" style="margin-bottom:0">
+        <span class="eyebrow" data-i18n="why_eyebrow" data-reveal>Neden Beauty Lab</span>
+        <h2 class="section-title" data-reveal>
+          <span data-i18n="why_title_a">Sizi</span>
+          <em data-i18n="why_title_em">Özel</em>
+          <span data-i18n="why_title_b">Hissettiren Detaylar.</span>
+        </h2>
+      </div>
+      <div class="features" style="margin-top:34px">
+        <div class="feature" data-reveal>
+          <div class="feature__num">01</div>
+          <h3 data-i18n="f1_t">Profesyonel Bakım</h3>
+          <p data-i18n="f1_d">Her uygulama detaylara özenle gerçekleştirilir.</p>
+        </div>
+        <div class="feature d1" data-reveal>
+          <div class="feature__num">02</div>
+          <h3 data-i18n="f2_t">Kişiye Özel Güzellik</h3>
+          <p data-i18n="f2_d">Uygulamalar her müşterinin tarzına uyarlanır.</p>
+        </div>
+        <div class="feature d2" data-reveal>
+          <div class="feature__num">03</div>
+          <h3 data-i18n="f3_t">Premium Deneyim</h3>
+          <p data-i18n="f3_d">Sakin, zarif ve konforlu bir salon ortamı.</p>
+        </div>
+        <div class="feature d3" data-reveal>
+          <div class="feature__num">04</div>
+          <h3 data-i18n="f4_t">Detaylar Önemlidir</h3>
+          <p data-i18n="f4_d">En küçük detaydan son kirpiğe kadar her şey özenle tamamlanır.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ SERVICES ============================ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow" data-i18n="services_eyebrow" data-reveal>Hizmetlerimiz</span>
+        <h2 class="section-title" data-reveal>
+          <span data-i18n="services_title_a">Her Detayı</span>
+          <em data-i18n="services_title_em">Kusursuz</em>
+          <span data-i18n="services_title_b">Uygulamalar.</span>
+        </h2>
+        <p class="section-lead" data-i18n="services_lead" data-reveal>Bir kategori seçin ve size en uygun uygulamayı keşfedin.</p>
+      </div>
+
+      <div class="filters" id="serviceFilters" data-reveal></div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================ GALLERY ============================ -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow" data-i18n="gallery_eyebrow" data-reveal>Galeri</span>
+        <h2 class="section-title" data-reveal>
+          <span data-i18n="gallery_title_a">İşlerimizden</span>
+          <em data-i18n="gallery_title_em">İlham</em>
+          <span data-i18n="gallery_title_b">Alın.</span>
+        </h2>
+        <p class="section-lead" data-i18n="gallery_lead" data-reveal>Kendi salon fotoğraflarınızı buraya kolayca ekleyebilirsiniz.</p>
+      </div>
+
+      <div class="filters" id="galleryFilters" data-reveal></div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================ INSTAGRAM ============================ -->
+  <section class="section section--tight" id="instagram">
+    <div class="container">
+      <div class="ig" data-reveal>
+        <div class="ig__head">
+          <div>
+            <span class="eyebrow" data-i18n="ig_eyebrow">Bizi Takip Edin</span>
+            <a class="ig__handle" href="https://www.instagram.com/beautylabistanbul/?hl=en" target="_blank" rel="noopener">
+              <span class="icon"></span>@beautylabistanbul
+            </a>
+            <p class="section-lead" style="margin-top:.6rem" data-i18n="ig_lead">En yeni çalışmalarımız için bizi takip edin.</p>
+          </div>
+          <a class="btn btn-primary btn-lg" href="https://www.instagram.com/beautylabistanbul/?hl=en" target="_blank" rel="noopener" data-i18n="ig_follow">Instagram’da Bizi Takip Et</a>
+        </div>
+        <div class="ig__grid" id="igGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CONTACT ============================ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow" data-i18n="contact_eyebrow" data-reveal>İletişim</span>
+        <h2 class="section-title" data-reveal>
+          <span data-i18n="contact_title_a">Sizi</span>
+          <em data-i18n="contact_title_em">Ağırlamaktan</em>
+          <span data-i18n="contact_title_b">Mutluluk Duyarız.</span>
+        </h2>
+        <p class="section-lead" data-i18n="contact_lead" data-reveal>Randevu ve sorularınız için bize ulaşın.</p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__card" data-reveal>
+          <div class="info-item">
+            <span class="ic" data-ic="pin"></span>
+            <div>
+              <h4 data-i18n="contact_addr_l">Adres</h4>
+              <p>BeautyLab İstanbul, Akat, Nilüfer Sk. No:20, 34335 Beşiktaş/İstanbul</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="ic" data-ic="phone"></span>
+            <div>
+              <h4 data-i18n="contact_phone_l">Telefon</h4>
+              <a href="tel:+905529000010">+90 552 900 00 10</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="ic" data-ic="ig"></span>
+            <div>
+              <h4 data-i18n="contact_ig_l">Instagram</h4>
+              <a href="https://www.instagram.com/beautylabistanbul/?hl=en" target="_blank" rel="noopener">@beautylabistanbul</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="ic" data-ic="clock"></span>
+            <div>
+              <h4 data-i18n="contact_hours_l">Çalışma Saatleri</h4>
+              <p data-i18n="contact_hours">Her gün · 10:00 – 20:00</p>
+            </div>
+          </div>
+
+          <div class="contact__actions">
+            <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=Beauty+Lab+Akat+Nilufer+Sokak+No+20+Besiktas+Istanbul" target="_blank" rel="noopener" data-i18n="btn_directions">Yol Tarifi Al</a>
+            <a class="btn btn-soft" href="tel:+905529000010" data-i18n="btn_call">Bizi Ara</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/beautylabistanbul/?hl=en" target="_blank" rel="noopener" data-i18n="btn_instagram">Instagram</a>
+          </div>
+        </div>
+
+        <a class="map" href="https://www.google.com/maps/search/?api=1&query=Beauty+Lab+Akat+Nilufer+Sokak+Besiktas+Istanbul" target="_blank" rel="noopener" data-reveal>
+          <div class="ph" data-static style="cursor:pointer">
+            <div class="ph__body" style="pointer-events:none">
+              <span class="map__pin"></span>
+              <span class="map__label" data-i18n="map_label">Google Haritalar konumu buraya eklenebilir</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="brand__name">BEAUTY LAB</span>
+          <p class="tag" data-i18n="footer_tag">Güzelliğiniz, bizim sanatımız.</p>
+          <p style="color:var(--brown-soft);font-size:.92rem;max-width:34ch" data-i18n="footer_desc">İstanbul’da premium güzellik uygulamaları.</p>
+          <a class="footer__social" href="https://www.instagram.com/beautylabistanbul/?hl=en" target="_blank" rel="noopener">
+            <span class="icon"></span>@beautylabistanbul
+          </a>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer_explore">Keşfet</h4>
+          <a href="#home" data-i18n="nav_home">Ana Sayfa</a>
+          <a href="#services" data-i18n="nav_services">Hizmetler</a>
+          <a href="#gallery" data-i18n="nav_gallery">Galeri</a>
+          <a href="#instagram" data-i18n="nav_instagram">Instagram</a>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer_contact">İletişim</h4>
+          <a href="#contact" data-i18n="nav_contact">İletişim</a>
+          <a href="tel:+905529000010">+90 552 900 00 10</a>
+          <a href="#" data-open-book data-i18n="nav_book">Randevu Al</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n="footer_rights">© 2026 Beauty Lab. Tüm hakları saklıdır.</span>
+        <span><span data-i18n="footer_made">İstanbul’da özenle hazırlandı</span> <span class="heart">♥</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="totop" id="toTop" aria-label="Top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ============================ MODAL ============================ -->
+  <div class="modal" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__card">
+      <button class="modal__close" id="modalClose" aria-label="Close">&times;</button>
+
+      <span class="modal__eyebrow" data-i18n="modal_eyebrow">Randevu Talebi</span>
+      <h2 class="modal__title" id="modalTitle" data-i18n="modal_title">Randevu Al</h2>
+      <p class="modal__sub" data-i18n="modal_sub">Bilgilerinizi bırakın, en kısa sürede size dönelim.</p>
+
+      <form class="form" id="bookForm" novalidate>
+        <div class="field">
+          <label for="f_name" data-i18n="f_name">Ad Soyad</label>
+          <input id="f_name" name="name" type="text" required data-i18n-ph="f_name_ph" />
+        </div>
+        <div class="field">
+          <label for="f_phone" data-i18n="f_phone">Telefon</label>
+          <input id="f_phone" name="phone" type="tel" required data-i18n-ph="f_phone_ph" />
+        </div>
+        <div class="field">
+          <label for="f_service" data-i18n="f_service">Hizmet</label>
+          <select id="f_service" name="service" required></select>
+        </div>
+        <div class="field row2">
+          <div class="field">
+            <label for="f_date" data-i18n="f_date">Tercih Edilen Tarih</label>
+            <input id="f_date" name="date" type="date" required />
+          </div>
+          <div class="field">
+            <label for="f_time" data-i18n="f_time">Tercih Edilen Saat</label>
+            <input id="f_time" name="time" type="time" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="f_notes" data-i18n="f_notes">Ek Notlar</label>
+          <textarea id="f_notes" name="notes" data-i18n-ph="f_notes_ph"></textarea>
+        </div>
+        <div class="form__actions">
+          <button type="submit" class="btn btn-whatsapp btn-block btn-lg" id="waBtn">
+            <span class="wa-ico" aria-hidden="true"></span>
+            <span data-i18n="modal_whatsapp">WhatsApp ile Randevu Al</span>
+          </button>
+        </div>
+        <p class="form__note" data-i18n="modal_note">Bu bir talep formudur; randevunuz onaylandığında sizinle iletişime geçeceğiz.</p>
+      </form>
+
+      <div class="modal__success">
+        <div class="success__ring">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <h3 data-i18n="success_title">Randevu talebiniz alındı ✨</h3>
+        <p data-i18n="success_msg">Teşekkürler! Talebinizi aldık ve en kısa sürede sizinle iletişime geçeceğiz.</p>
+        <div class="summary">
+          <div><span data-i18n="sum_name">Ad Soyad</span><span id="sumName">—</span></div>
+          <div><span data-i18n="sum_service">Hizmet</span><span id="sumService">—</span></div>
+          <div><span data-i18n="sum_date">Tarih</span><span id="sumDate">—</span></div>
+          <div><span data-i18n="sum_time">Saat</span><span id="sumTime">—</span></div>
+        </div>
+        <button class="btn btn-primary btn-lg" id="successClose" data-i18n="success_close">Harika, kapat</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================ LIGHTBOX ============================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo">
+    <div class="lightbox__overlay" id="lightboxOverlay" style="position:absolute;inset:0"></div>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="Beauty Lab" />
+  </div>
+
+  <!-- Hidden file input reused by every placeholder -->
+  <input type="file" id="photoInput" accept="image/*" hidden />
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
